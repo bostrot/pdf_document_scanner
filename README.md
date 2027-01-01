@@ -111,6 +111,9 @@ class ScanPage extends StatelessWidget {
   aspect ratio you can modify `_buildSearchablePdf` in the source to
   specify another `PdfPageFormat`.
 
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
+
 ## License
 
 This project is provided as is under the MIT license. See LICENSE for
